@@ -1,0 +1,6 @@
+{
+  "name": "AquaDroids",
+  "description": "Juego de relajación y acción estilo Frutiger Aero y Material 3 Expressive para adoptar, cuidar, alimentar y evolucionar pequeños Bugdroids de agua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

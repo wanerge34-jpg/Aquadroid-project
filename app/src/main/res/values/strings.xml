@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AquaDroids</string>
+    <string name="nav_sanctuary">Santuario</string>
+    <string name="nav_evolution">Evolución</string>
+    <string name="nav_games">AcuaJuegos</string>
+    <string name="nav_hatchery">Adopción</string>
+    <string name="cd_sanctuary_bg">Fondo acuático iluminado del santuario</string>
+    <string name="cd_marine_home_bg">Interior personalizable de la casa marina</string>
+    <string name="cd_marine_school_bg">Escuela cristalina marina y salón público</string>
+    <string name="cd_hatchery_banner">Banner cristalino del criadero Frutiger Aero</string>
+    <string name="cd_settings">Ajustes de hábitat</string>
+    <string name="cd_zen_mode">Alternar modo zen</string>
+</resources>
